@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 762
+By severity:
+  ERROR: 508
+  INFO: 254
+By validator:
+  dandi: 254
+  pynwb: 254
+  nwbinspector: 254
+By standard:
+  N/A: 508
+  DANDI-LAYOUT: 254
