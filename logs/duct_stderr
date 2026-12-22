@@ -1,0 +1,287 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:50:32,819 [    INFO] Validating 254 files
+2026-12-22 14:50:45,815 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:46,105 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:46,455 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:46,874 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:47,091 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:47,368 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:47,558 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:47,656 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:50:47,738 [    INFO] [1/254] sub-178/sub-178_ses-20201026.nwb: 2 issues
+2026-12-22 14:50:48,139 [    INFO] [2/254] sub-178/sub-178_ses-20201027.nwb: 2 issues
+2026-12-22 14:50:48,599 [    INFO] [3/254] sub-178/sub-178_ses-20210305.nwb: 2 issues
+2026-12-22 14:50:49,115 [    INFO] [4/254] sub-178/sub-178_ses-20201005.nwb: 2 issues
+2026-12-22 14:50:49,545 [    INFO] [5/254] sub-178/sub-178_ses-20201015.nwb: 2 issues
+2026-12-22 14:50:49,545 [    INFO] [6/254] sub-178/sub-178_ses-20201009.nwb: 2 issues
+2026-12-22 14:50:49,944 [    INFO] [7/254] sub-178/sub-178_ses-20200929.nwb: 2 issues
+2026-12-22 14:50:50,320 [    INFO] [8/254] sub-178/sub-178_ses-20200925.nwb: 2 issues
+2026-12-22 14:50:52,817 [    INFO] [9/254] sub-178/sub-178_ses-20200921.nwb: 2 issues
+2026-12-22 14:50:53,789 [    INFO] [10/254] sub-178/sub-178_ses-20201030.nwb: 2 issues
+2026-12-22 14:50:54,194 [    INFO] [11/254] sub-178/sub-178_ses-20210309.nwb: 2 issues
+2026-12-22 14:50:54,568 [    INFO] [12/254] sub-178/sub-178_ses-20201014.nwb: 2 issues
+2026-12-22 14:50:54,667 [    INFO] [13/254] sub-178/sub-178_ses-20210209.nwb: 2 issues
+2026-12-22 14:50:55,335 [    INFO] [14/254] sub-178/sub-178_ses-20200924.nwb: 2 issues
+2026-12-22 14:50:55,457 [    INFO] [15/254] sub-178/sub-178_ses-20200923.nwb: 2 issues
+2026-12-22 14:50:55,944 [    INFO] [16/254] sub-178/sub-178.nwb: 2 issues
+2026-12-22 14:50:58,428 [    INFO] [17/254] sub-178/sub-178_ses-20201001.nwb: 2 issues
+2026-12-22 14:50:59,736 [    INFO] [18/254] sub-178/sub-178_ses-20210316.nwb: 2 issues
+2026-12-22 14:50:59,836 [    INFO] [19/254] sub-178/sub-178_ses-20201021.nwb: 2 issues
+2026-12-22 14:51:00,382 [    INFO] [20/254] sub-178/sub-178_ses-20201019.nwb: 2 issues
+2026-12-22 14:51:01,526 [    INFO] [21/254] sub-182/sub-182_ses-20201014.nwb: 2 issues
+2026-12-22 14:51:01,578 [    INFO] [22/254] sub-178/sub-178_ses-20201006.nwb: 2 issues
+2026-12-22 14:51:01,659 [    INFO] [23/254] sub-182/sub-182_ses-20200925.nwb: 2 issues
+2026-12-22 14:51:01,662 [    INFO] [24/254] sub-182/sub-182_ses-20200923.nwb: 2 issues
+2026-12-22 14:51:03,450 [    INFO] [25/254] sub-182/sub-182_ses-20201002.nwb: 2 issues
+2026-12-22 14:51:05,086 [    INFO] [26/254] sub-182/sub-182_ses-20201019.nwb: 2 issues
+2026-12-22 14:51:05,333 [    INFO] [27/254] sub-182/sub-182_ses-20201007.nwb: 2 issues
+2026-12-22 14:51:06,057 [    INFO] [28/254] sub-182/sub-182_ses-20200929.nwb: 2 issues
+2026-12-22 14:51:06,730 [    INFO] [29/254] sub-182/sub-182_ses-20201016.nwb: 2 issues
+2026-12-22 14:51:06,909 [    INFO] [30/254] sub-182/sub-182_ses-20201027.nwb: 2 issues
+2026-12-22 14:51:07,475 [    INFO] [31/254] sub-182/sub-182_ses-20201021.nwb: 2 issues
+2026-12-22 14:51:07,678 [    INFO] [32/254] sub-182/sub-182_ses-20201006.nwb: 2 issues
+2026-12-22 14:51:08,733 [    INFO] [33/254] sub-182/sub-182_ses-20200930.nwb: 2 issues
+2026-12-22 14:51:10,858 [    INFO] [34/254] sub-182/sub-182_ses-20201001.nwb: 2 issues
+2026-12-22 14:51:10,926 [    INFO] [35/254] sub-182/sub-182_ses-20201012.nwb: 2 issues
+2026-12-22 14:51:12,416 [    INFO] [36/254] sub-182/sub-182_ses-20201030.nwb: 2 issues
+2026-12-22 14:51:12,593 [    INFO] [37/254] sub-182/sub-182_ses-20200924.nwb: 2 issues
+2026-12-22 14:51:12,739 [    INFO] [38/254] sub-182/sub-182_ses-20201026.nwb: 2 issues
+2026-12-22 14:51:13,446 [    INFO] [39/254] sub-187/sub-187_ses-20200923.nwb: 2 issues
+2026-12-22 14:51:13,670 [    INFO] [40/254] sub-187/sub-187_ses-20201001.nwb: 2 issues
+2026-12-22 14:51:14,157 [    INFO] [41/254] sub-187/sub-187_ses-20200924.nwb: 2 issues
+2026-12-22 14:51:16,455 [    INFO] [42/254] sub-187/sub-187_ses-20200930.nwb: 2 issues
+2026-12-22 14:51:16,674 [    INFO] [43/254] sub-187/sub-187_ses-20200929.nwb: 2 issues
+2026-12-22 14:51:17,680 [    INFO] [44/254] sub-187/sub-187_ses-20201002.nwb: 2 issues
+2026-12-22 14:51:18,097 [    INFO] [45/254] sub-187/sub-187_ses-20200925.nwb: 2 issues
+2026-12-22 14:51:18,473 [    INFO] [46/254] sub-192/sub-192_ses-20201029.nwb: 2 issues
+2026-12-22 14:51:19,026 [    INFO] [47/254] sub-192/sub-192_ses-20201012.nwb: 2 issues
+2026-12-22 14:51:19,315 [    INFO] [48/254] sub-192/sub-192_ses-20201008.nwb: 2 issues
+2026-12-22 14:51:20,574 [    INFO] [49/254] sub-192/sub-192_ses-20210304.nwb: 2 issues
+2026-12-22 14:51:21,963 [    INFO] [50/254] sub-192/sub-192_ses-20201002.nwb: 2 issues
+2026-12-22 14:51:23,154 [    INFO] [51/254] sub-192/sub-192_ses-20201001.nwb: 2 issues
+2026-12-22 14:51:23,738 [    INFO] [52/254] sub-192/sub-192_ses-20201028.nwb: 2 issues
+2026-12-22 14:51:24,422 [    INFO] [53/254] sub-192/sub-192_ses-20201006.nwb: 2 issues
+2026-12-22 14:51:24,558 [    INFO] [54/254] sub-192/sub-192_ses-20201005.nwb: 2 issues
+2026-12-22 14:51:24,823 [    INFO] [55/254] sub-192/sub-192_ses-20201016.nwb: 2 issues
+2026-12-22 14:51:25,876 [    INFO] [56/254] sub-192/sub-192_ses-20201007.nwb: 2 issues
+2026-12-22 14:51:26,465 [    INFO] [57/254] sub-192/sub-192_ses-20210311.nwb: 2 issues
+2026-12-22 14:51:27,280 [    INFO] [58/254] sub-192/sub-192_ses-20200930.nwb: 2 issues
+2026-12-22 14:51:28,591 [    INFO] [59/254] sub-192/sub-192_ses-20201014.nwb: 2 issues
+2026-12-22 14:51:29,020 [    INFO] [60/254] sub-192/sub-192_ses-20201026.nwb: 2 issues
+2026-12-22 14:51:29,862 [    INFO] [61/254] sub-192/sub-192_ses-20201015.nwb: 2 issues
+2026-12-22 14:51:30,135 [    INFO] [62/254] sub-192/sub-192_ses-20210317.nwb: 2 issues
+2026-12-22 14:51:30,599 [    INFO] [63/254] sub-198/sub-198_ses-20201028.nwb: 2 issues
+2026-12-22 14:51:31,550 [    INFO] [64/254] sub-198/sub-198_ses-20201019.nwb: 2 issues
+2026-12-22 14:51:31,990 [    INFO] [65/254] sub-198/sub-198_ses-20201026.nwb: 2 issues
+2026-12-22 14:51:32,929 [    INFO] [66/254] sub-196/sub-196_ses-20201019.nwb: 2 issues
+2026-12-22 14:51:33,713 [    INFO] [67/254] sub-196/sub-196_ses-20201020.nwb: 2 issues
+2026-12-22 14:51:34,638 [    INFO] [68/254] sub-196/sub-196_ses-20210209.nwb: 2 issues
+2026-12-22 14:51:35,323 [    INFO] [69/254] sub-196/sub-196.nwb: 2 issues
+2026-12-22 14:51:35,554 [    INFO] [70/254] sub-196/sub-196_ses-20201026.nwb: 2 issues
+2026-12-22 14:51:36,245 [    INFO] [71/254] sub-196/sub-196_ses-20201028.nwb: 2 issues
+2026-12-22 14:51:36,983 [    INFO] [72/254] sub-196/sub-196_ses-20201015.nwb: 2 issues
+2026-12-22 14:51:37,697 [    INFO] [73/254] sub-196/sub-196_ses-20201016.nwb: 2 issues
+2026-12-22 14:51:38,912 [    INFO] [74/254] sub-185/sub-185_ses-20201012.nwb: 2 issues
+2026-12-22 14:51:39,663 [    INFO] [75/254] sub-185/sub-185_ses-20200923.nwb: 2 issues
+2026-12-22 14:51:39,981 [    INFO] [76/254] sub-185/sub-185_ses-20200929.nwb: 2 issues
+2026-12-22 14:51:40,659 [    INFO] [77/254] sub-185/sub-185_ses-20200924.nwb: 2 issues
+2026-12-22 14:51:41,032 [    INFO] [78/254] sub-185/sub-185_ses-20201001.nwb: 2 issues
+2026-12-22 14:51:41,594 [    INFO] [79/254] sub-185/sub-185_ses-20201007.nwb: 2 issues
+2026-12-22 14:51:42,770 [    INFO] [80/254] sub-185/sub-185_ses-20201014.nwb: 2 issues
+2026-12-22 14:51:43,664 [    INFO] [81/254] sub-185/sub-185_ses-20201026.nwb: 2 issues
+2026-12-22 14:51:44,603 [    INFO] [82/254] sub-185/sub-185_ses-20201016.nwb: 2 issues
+2026-12-22 14:51:45,603 [    INFO] [83/254] sub-185/sub-185_ses-20201021.nwb: 2 issues
+2026-12-22 14:51:46,047 [    INFO] [84/254] sub-185/sub-185_ses-20200930.nwb: 2 issues
+2026-12-22 14:51:47,228 [    INFO] [85/254] sub-185/sub-185_ses-20201019.nwb: 2 issues
+2026-12-22 14:51:47,310 [    INFO] [86/254] sub-185/sub-185_ses-20200925.nwb: 2 issues
+2026-12-22 14:51:47,746 [    INFO] [87/254] sub-185/sub-185_ses-20201027.nwb: 2 issues
+2026-12-22 14:51:48,986 [    INFO] [88/254] sub-185/sub-185_ses-20201030.nwb: 2 issues
+2026-12-22 14:51:49,204 [    INFO] [89/254] sub-185/sub-185_ses-20201002.nwb: 2 issues
+2026-12-22 14:51:49,960 [    INFO] [90/254] sub-185/sub-185_ses-20201006.nwb: 2 issues
+2026-12-22 14:51:51,243 [    INFO] [91/254] sub-199/sub-199_ses-20201028.nwb: 2 issues
+2026-12-22 14:51:51,553 [    INFO] [92/254] sub-199/sub-199_ses-20201026.nwb: 2 issues
+2026-12-22 14:51:52,991 [    INFO] [93/254] sub-193/sub-193_ses-20201005.nwb: 2 issues
+2026-12-22 14:51:53,089 [    INFO] [94/254] sub-199/sub-199_ses-20201019.nwb: 2 issues
+2026-12-22 14:51:53,267 [    INFO] [95/254] sub-199/sub-199_ses-20201029.nwb: 2 issues
+2026-12-22 14:51:54,567 [    INFO] [96/254] sub-193/sub-193_ses-20201014.nwb: 2 issues
+2026-12-22 14:51:54,780 [    INFO] [97/254] sub-193/sub-193_ses-20210304.nwb: 2 issues
+2026-12-22 14:51:55,309 [    INFO] [98/254] sub-193/sub-193_ses-20201012.nwb: 2 issues
+2026-12-22 14:51:56,670 [    INFO] [99/254] sub-193/sub-193_ses-20201029.nwb: 2 issues
+2026-12-22 14:51:57,374 [    INFO] [100/254] sub-193/sub-193_ses-20210317.nwb: 2 issues
+2026-12-22 14:51:58,296 [    INFO] [101/254] sub-193/sub-193_ses-20201001.nwb: 2 issues
+2026-12-22 14:51:58,444 [    INFO] [102/254] sub-193/sub-193_ses-20201007.nwb: 2 issues
+2026-12-22 14:51:58,821 [    INFO] [103/254] sub-193/sub-193_ses-20201006.nwb: 2 issues
+2026-12-22 14:51:59,744 [    INFO] [104/254] sub-193/sub-193_ses-20201008.nwb: 2 issues
+2026-12-22 14:51:59,883 [    INFO] [105/254] sub-193/sub-193_ses-20201026.nwb: 2 issues
+2026-12-22 14:52:00,904 [    INFO] [106/254] sub-193/sub-193_ses-20201002.nwb: 2 issues
+2026-12-22 14:52:02,498 [    INFO] [107/254] sub-193/sub-193_ses-20210310.nwb: 2 issues
+2026-12-22 14:52:03,487 [    INFO] [108/254] sub-193/sub-193_ses-20201015.nwb: 2 issues
+2026-12-22 14:52:03,815 [    INFO] [109/254] sub-193/sub-193_ses-20201028.nwb: 2 issues
+2026-12-22 14:52:04,129 [    INFO] [110/254] sub-193/sub-193_ses-20210209.nwb: 2 issues
+2026-12-22 14:52:04,648 [    INFO] [111/254] sub-193/sub-193.nwb: 2 issues
+2026-12-22 14:52:05,487 [    INFO] [112/254] sub-193/sub-193_ses-20201016.nwb: 2 issues
+2026-12-22 14:52:05,571 [    INFO] [113/254] sub-193/sub-193_ses-20200930.nwb: 2 issues
+2026-12-22 14:52:06,753 [    INFO] [114/254] sub-189/sub-189_ses-20201029.nwb: 2 issues
+2026-12-22 14:52:08,306 [    INFO] [115/254] sub-189/sub-189_ses-20201001.nwb: 2 issues
+2026-12-22 14:52:09,841 [    INFO] [116/254] sub-189/sub-189_ses-20201002.nwb: 2 issues
+2026-12-22 14:52:10,560 [    INFO] [117/254] sub-189/sub-189_ses-20201028.nwb: 2 issues
+2026-12-22 14:52:10,854 [    INFO] [118/254] sub-189/sub-189_ses-20200930.nwb: 2 issues
+2026-12-22 14:52:11,015 [    INFO] [119/254] sub-189/sub-189_ses-20201005.nwb: 2 issues
+2026-12-22 14:52:12,075 [    INFO] [120/254] sub-189/sub-189_ses-20201006.nwb: 2 issues
+2026-12-22 14:52:12,261 [    INFO] [121/254] sub-191/sub-191_ses-20201001.nwb: 2 issues
+2026-12-22 14:52:12,385 [    INFO] [122/254] sub-189/sub-189_ses-20201007.nwb: 2 issues
+2026-12-22 14:52:13,970 [    INFO] [123/254] sub-191/sub-191_ses-20201008.nwb: 2 issues
+2026-12-22 14:52:15,352 [    INFO] [124/254] sub-191/sub-191_ses-20201002.nwb: 2 issues
+2026-12-22 14:52:16,162 [    INFO] [125/254] sub-191/sub-191_ses-20201012.nwb: 2 issues
+2026-12-22 14:52:16,342 [    INFO] [126/254] sub-191/sub-191_ses-20201006.nwb: 2 issues
+2026-12-22 14:52:17,072 [    INFO] [127/254] sub-191/sub-191_ses-20201005.nwb: 2 issues
+2026-12-22 14:52:17,365 [    INFO] [128/254] sub-191/sub-191_ses-20201016.nwb: 2 issues
+2026-12-22 14:52:17,622 [    INFO] [129/254] sub-191/sub-191_ses-20201007.nwb: 2 issues
+2026-12-22 14:52:18,144 [    INFO] [130/254] sub-191/sub-191_ses-20201015.nwb: 2 issues
+2026-12-22 14:52:19,394 [    INFO] [131/254] sub-191/sub-191_ses-20201026.nwb: 2 issues
+2026-12-22 14:52:20,429 [    INFO] [132/254] sub-191/sub-191_ses-20201029.nwb: 2 issues
+2026-12-22 14:52:21,160 [    INFO] [133/254] sub-191/sub-191_ses-20200930.nwb: 2 issues
+2026-12-22 14:52:21,582 [    INFO] [134/254] sub-191/sub-191_ses-20201028.nwb: 2 issues
+2026-12-22 14:52:22,510 [    INFO] [135/254] sub-191/sub-191_ses-20201013.nwb: 2 issues
+2026-12-22 14:52:22,937 [    INFO] [136/254] sub-191/sub-191_ses-20201014.nwb: 2 issues
+2026-12-22 14:52:23,092 [    INFO] [137/254] sub-190/sub-190_ses-20201016.nwb: 2 issues
+2026-12-22 14:52:23,760 [    INFO] [138/254] sub-190/sub-190_ses-20201009.nwb: 2 issues
+2026-12-22 14:52:24,590 [    INFO] [139/254] sub-190/sub-190_ses-20200930.nwb: 2 issues
+2026-12-22 14:52:26,490 [    INFO] [140/254] sub-190/sub-190_ses-20201007.nwb: 2 issues
+2026-12-22 14:52:27,102 [    INFO] [141/254] sub-190/sub-190_ses-20201006.nwb: 2 issues
+2026-12-22 14:52:27,137 [    INFO] [142/254] sub-190/sub-190_ses-20201026.nwb: 2 issues
+2026-12-22 14:52:27,739 [    INFO] [143/254] sub-190/sub-190_ses-20201001.nwb: 2 issues
+2026-12-22 14:52:28,089 [    INFO] [144/254] sub-190/sub-190_ses-20201002.nwb: 2 issues
+2026-12-22 14:52:29,151 [    INFO] [145/254] sub-190/sub-190_ses-20210316.nwb: 2 issues
+2026-12-22 14:52:29,522 [    INFO] [146/254] sub-190/sub-190_ses-20201015.nwb: 2 issues
+2026-12-22 14:52:30,582 [    INFO] [147/254] sub-190/sub-190_ses-20201029.nwb: 2 issues
+2026-12-22 14:52:32,210 [    INFO] [148/254] sub-190/sub-190_ses-20201005.nwb: 2 issues
+2026-12-22 14:52:33,108 [    INFO] [149/254] sub-190/sub-190_ses-20201008.nwb: 2 issues
+2026-12-22 14:52:33,120 [    INFO] [150/254] sub-190/sub-190_ses-20210305.nwb: 2 issues
+2026-12-22 14:52:33,469 [    INFO] [151/254] sub-190/sub-190_ses-20201012.nwb: 2 issues
+2026-12-22 14:52:34,130 [    INFO] [152/254] sub-190/sub-190_ses-20201028.nwb: 2 issues
+2026-12-22 14:52:34,675 [    INFO] [153/254] sub-190/sub-190_ses-20201014.nwb: 2 issues
+2026-12-22 14:52:35,058 [    INFO] [154/254] sub-190/sub-190_ses-20210309.nwb: 2 issues
+2026-12-22 14:52:35,852 [    INFO] [155/254] sub-200/sub-200_ses-20210305.nwb: 2 issues
+2026-12-22 14:52:37,690 [    INFO] [156/254] sub-200/sub-200_ses-20210318.nwb: 2 issues
+2026-12-22 14:52:38,785 [    INFO] [157/254] sub-200/sub-200_ses-20210311.nwb: 2 issues
+2026-12-22 14:52:38,813 [    INFO] [158/254] sub-200/sub-200_ses-20210210.nwb: 2 issues
+2026-12-22 14:52:39,513 [    INFO] [159/254] sub-176/sub-176_ses-20201015.nwb: 2 issues
+2026-12-22 14:52:39,717 [    INFO] [160/254] sub-176/sub-176_ses-20201030.nwb: 2 issues
+2026-12-22 14:52:40,023 [    INFO] [161/254] sub-176/sub-176_ses-20200921.nwb: 2 issues
+2026-12-22 14:52:40,439 [    INFO] [162/254] sub-176/sub-176_ses-20200929.nwb: 2 issues
+2026-12-22 14:52:41,569 [    INFO] [163/254] sub-176/sub-176_ses-20201005.nwb: 2 issues
+2026-12-22 14:52:43,506 [    INFO] [164/254] sub-176/sub-176_ses-20201006.nwb: 2 issues
+2026-12-22 14:52:43,941 [    INFO] [165/254] sub-176/sub-176_ses-20201021.nwb: 2 issues
+2026-12-22 14:52:44,157 [    INFO] [166/254] sub-176/sub-176_ses-20201001.nwb: 2 issues
+2026-12-22 14:52:45,100 [    INFO] [167/254] sub-176/sub-176_ses-20201027.nwb: 2 issues
+2026-12-22 14:52:45,323 [    INFO] [168/254] sub-176/sub-176_ses-20200925.nwb: 2 issues
+2026-12-22 14:52:45,344 [    INFO] [169/254] sub-176/sub-176_ses-20201026.nwb: 2 issues
+2026-12-22 14:52:45,827 [    INFO] [170/254] sub-176/sub-176_ses-20200923.nwb: 2 issues
+2026-12-22 14:52:47,164 [    INFO] [171/254] sub-176/sub-176_ses-20201019.nwb: 2 issues
+2026-12-22 14:52:48,881 [    INFO] [172/254] sub-176/sub-176_ses-20200924.nwb: 2 issues
+2026-12-22 14:52:49,543 [    INFO] [173/254] sub-176/sub-176_ses-20201014.nwb: 2 issues
+2026-12-22 14:52:50,028 [    INFO] [174/254] sub-184/sub-184_ses-20200925.nwb: 2 issues
+2026-12-22 14:52:50,394 [    INFO] [175/254] sub-184/sub-184_ses-20200923.nwb: 2 issues
+2026-12-22 14:52:50,667 [    INFO] [176/254] sub-184/sub-184_ses-20201021.nwb: 2 issues
+2026-12-22 14:52:51,342 [    INFO] [177/254] sub-184/sub-184_ses-20201001.nwb: 2 issues
+2026-12-22 14:52:51,582 [    INFO] [178/254] sub-184/sub-184_ses-20200929.nwb: 2 issues
+2026-12-22 14:52:53,058 [    INFO] [179/254] sub-184/sub-184_ses-20200924.nwb: 2 issues
+2026-12-22 14:52:55,400 [    INFO] [180/254] sub-184/sub-184_ses-20201027.nwb: 2 issues
+2026-12-22 14:52:55,481 [    INFO] [181/254] sub-184/sub-184_ses-20201014.nwb: 2 issues
+2026-12-22 14:52:56,136 [    INFO] [182/254] sub-184/sub-184_ses-20201007.nwb: 2 issues
+2026-12-22 14:52:56,148 [    INFO] [183/254] sub-184/sub-184_ses-20200930.nwb: 2 issues
+2026-12-22 14:52:56,562 [    INFO] [184/254] sub-184/sub-184_ses-20201019.nwb: 2 issues
+2026-12-22 14:52:56,709 [    INFO] [185/254] sub-184/sub-184_ses-20201016.nwb: 2 issues
+2026-12-22 14:52:57,005 [    INFO] [186/254] sub-184/sub-184_ses-20201006.nwb: 2 issues
+2026-12-22 14:52:58,330 [    INFO] [187/254] sub-184/sub-184_ses-20201026.nwb: 2 issues
+2026-12-22 14:53:00,711 [    INFO] [188/254] sub-184/sub-184_ses-20201030.nwb: 2 issues
+2026-12-22 14:53:00,857 [    INFO] [189/254] sub-184/sub-184_ses-20201002.nwb: 2 issues
+2026-12-22 14:53:01,530 [    INFO] [190/254] sub-179/sub-179_ses-20200925.nwb: 2 issues
+2026-12-22 14:53:02,242 [    INFO] [191/254] sub-179/sub-179_ses-20201008.nwb: 2 issues
+2026-12-22 14:53:02,351 [    INFO] [192/254] sub-179/sub-179_ses-20201015.nwb: 2 issues
+2026-12-22 14:53:02,442 [    INFO] [193/254] sub-179/sub-179_ses-20201030.nwb: 2 issues
+2026-12-22 14:53:02,531 [    INFO] [194/254] sub-179/sub-179_ses-20200924.nwb: 2 issues
+2026-12-22 14:53:04,063 [    INFO] [195/254] sub-179/sub-179_ses-20200923.nwb: 2 issues
+2026-12-22 14:53:05,999 [    INFO] [196/254] sub-179/sub-179_ses-20201012.nwb: 2 issues
+2026-12-22 14:53:06,069 [    INFO] [197/254] sub-179/sub-179_ses-20200930.nwb: 2 issues
+2026-12-22 14:53:06,840 [    INFO] [198/254] sub-179/sub-179_ses-20200921.nwb: 2 issues
+2026-12-22 14:53:07,631 [    INFO] [199/254] sub-179/sub-179_ses-20200929.nwb: 2 issues
+2026-12-22 14:53:07,906 [    INFO] [200/254] sub-179/sub-179_ses-20201014.nwb: 2 issues
+2026-12-22 14:53:07,995 [    INFO] [201/254] sub-179/sub-179_ses-20201006.nwb: 2 issues
+2026-12-22 14:53:08,324 [    INFO] [202/254] sub-179/sub-179_ses-20201005.nwb: 2 issues
+2026-12-22 14:53:09,708 [    INFO] [203/254] sub-179/sub-179_ses-20201026.nwb: 2 issues
+2026-12-22 14:53:11,634 [    INFO] [204/254] sub-179/sub-179_ses-20201019.nwb: 2 issues
+2026-12-22 14:53:12,289 [    INFO] [205/254] sub-179/sub-179_ses-20201021.nwb: 2 issues
+2026-12-22 14:53:12,544 [    INFO] [206/254] sub-179/sub-179_ses-20201009.nwb: 2 issues
+2026-12-22 14:53:13,364 [    INFO] [207/254] sub-179/sub-179_ses-20201027.nwb: 2 issues
+2026-12-22 14:53:13,845 [    INFO] [208/254] sub-179/sub-179_ses-20201002.nwb: 2 issues
+2026-12-22 14:53:14,361 [    INFO] [209/254] sub-195/sub-195_ses-20201015.nwb: 2 issues
+2026-12-22 14:53:14,810 [    INFO] [210/254] sub-179/sub-179_ses-20201001.nwb: 2 issues
+2026-12-22 14:53:16,108 [    INFO] [211/254] sub-195/sub-195_ses-20201028.nwb: 2 issues
+2026-12-22 14:53:17,851 [    INFO] [212/254] sub-195/sub-195_ses-20201020.nwb: 2 issues
+2026-12-22 14:53:18,420 [    INFO] [213/254] sub-195/sub-195_ses-20201026.nwb: 2 issues
+2026-12-22 14:53:18,716 [    INFO] [214/254] sub-195/sub-195_ses-20201029.nwb: 2 issues
+2026-12-22 14:53:18,818 [    INFO] [215/254] sub-195/sub-195_ses-20201019.nwb: 2 issues
+2026-12-22 14:53:19,904 [    INFO] [216/254] sub-197/sub-197_ses-20201015.nwb: 2 issues
+2026-12-22 14:53:19,973 [    INFO] [217/254] sub-197/sub-197_ses-20201019.nwb: 2 issues
+2026-12-22 14:53:21,068 [    INFO] [218/254] sub-197/sub-197_ses-20201020.nwb: 2 issues
+2026-12-22 14:53:21,410 [    INFO] [219/254] sub-197/sub-197_ses-20201016.nwb: 2 issues
+2026-12-22 14:53:23,077 [    INFO] [220/254] sub-197/sub-197_ses-20201029.nwb: 2 issues
+2026-12-22 14:53:23,758 [    INFO] [221/254] sub-181/sub-181_ses-20200925.nwb: 2 issues
+2026-12-22 14:53:24,373 [    INFO] [222/254] sub-181/sub-181_ses-20201001.nwb: 2 issues
+2026-12-22 14:53:25,170 [    INFO] [223/254] sub-181/sub-181_ses-20201030.nwb: 2 issues
+2026-12-22 14:53:25,279 [    INFO] [224/254] sub-181/sub-181_ses-20201008.nwb: 2 issues
+2026-12-22 14:53:25,794 [    INFO] [225/254] sub-181/sub-181_ses-20201021.nwb: 2 issues
+2026-12-22 14:53:26,636 [    INFO] [226/254] sub-181/sub-181_ses-20200930.nwb: 2 issues
+2026-12-22 14:53:27,102 [    INFO] [227/254] sub-181/sub-181_ses-20201014.nwb: 2 issues
+2026-12-22 14:53:28,548 [    INFO] [228/254] sub-181/sub-181_ses-20201019.nwb: 2 issues
+2026-12-22 14:53:29,171 [    INFO] [229/254] sub-181/sub-181_ses-20201002.nwb: 2 issues
+2026-12-22 14:53:29,676 [    INFO] [230/254] sub-181/sub-181_ses-20200923.nwb: 2 issues
+2026-12-22 14:53:30,223 [    INFO] [231/254] sub-181/sub-181_ses-20200921.nwb: 2 issues
+2026-12-22 14:53:31,249 [    INFO] [232/254] sub-181/sub-181_ses-20201005.nwb: 2 issues
+2026-12-22 14:53:31,314 [    INFO] [233/254] sub-181/sub-181_ses-20201006.nwb: 2 issues
+2026-12-22 14:53:32,262 [    INFO] [234/254] sub-181/sub-181_ses-20201009.nwb: 2 issues
+2026-12-22 14:53:32,461 [    INFO] [235/254] sub-181/sub-181_ses-20201027.nwb: 2 issues
+2026-12-22 14:53:33,694 [    INFO] [236/254] sub-181/sub-181_ses-20200924.nwb: 2 issues
+2026-12-22 14:53:34,900 [    INFO] [237/254] sub-180/sub-180_ses-20201019.nwb: 2 issues
+2026-12-22 14:53:35,110 [    INFO] [238/254] sub-181/sub-181_ses-20201015.nwb: 2 issues
+2026-12-22 14:53:36,318 [    INFO] [239/254] sub-180/sub-180_ses-20201002.nwb: 2 issues
+2026-12-22 14:53:37,086 [    INFO] [240/254] sub-180/sub-180_ses-20201009.nwb: 2 issues
+2026-12-22 14:53:37,137 [    INFO] [241/254] sub-180/sub-180_ses-20201015.nwb: 2 issues
+2026-12-22 14:53:37,981 [    INFO] [242/254] sub-180/sub-180_ses-20201005.nwb: 2 issues
+2026-12-22 14:53:38,516 [    INFO] [243/254] sub-180/sub-180_ses-20200923.nwb: 2 issues
+2026-12-22 14:53:39,403 [    INFO] [244/254] sub-180/sub-180_ses-20201030.nwb: 2 issues
+2026-12-22 14:53:40,780 [    INFO] [245/254] sub-180/sub-180_ses-20201021.nwb: 2 issues
+2026-12-22 14:53:41,323 [    INFO] [246/254] sub-180/sub-180_ses-20201006.nwb: 2 issues
+2026-12-22 14:53:42,083 [    INFO] [247/254] sub-180/sub-180_ses-20201014.nwb: 2 issues
+2026-12-22 14:53:42,640 [    INFO] [248/254] sub-180/sub-180_ses-20200924.nwb: 2 issues
+2026-12-22 14:53:43,465 [    INFO] [249/254] sub-180/sub-180_ses-20201027.nwb: 2 issues
+2026-12-22 14:53:43,594 [    INFO] [250/254] sub-180/sub-180_ses-20200925.nwb: 2 issues
+2026-12-22 14:53:43,897 [    INFO] [251/254] sub-180/sub-180_ses-20200929.nwb: 2 issues
+2026-12-22 14:53:43,937 [    INFO] [252/254] sub-180/sub-180_ses-20201026.nwb: 2 issues
+2026-12-22 14:53:44,632 [    INFO] [253/254] sub-180/sub-180_ses-20201001.nwb: 2 issues
+2026-12-22 14:53:44,823 [    INFO] [254/254] sub-180/sub-180_ses-20200921.nwb: 2 issues
+2026-12-22 14:53:46,181 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 762
+By severity:
+  ERROR: 508
+  INFO: 254
+By validator:
+  dandi: 254
+  pynwb: 254
+  nwbinspector: 254
+By standard:
+  N/A: 508
+  DANDI-LAYOUT: 254
+2026-12-22 14:53:46,182 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.50.30Z-4068.log
+2026-12-22 14:53:47,008 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.53.46Z-59726.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
